@@ -1,0 +1,149 @@
+# ===========================================
+# .gitignore para proyecto C# (Clean Architecture)
+# ===========================================
+
+# Archivos del sistema
+########################
+*.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# Archivos de usuario de Visual Studio / Rider
+########################
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+########################
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Tt]emp/
+[Tt]mp/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+Debug*/
+Release*/
+Releases/
+artifacts/
+
+# Publicaciones y despliegues
+########################
+*.Publish.xml
+publish/
+wwwroot/dist/
+wwwroot/node_modules/
+wwwroot/lib/
+
+# Archivos generados por herramientas
+########################
+TestResult*/
+[TestResults]/
+*.trx
+*.coverage
+*.coveragexml
+*.nupkg
+*.snupkg
+
+# Archivos de dependencias
+########################
+node_modules/
+bower_components/
+packages/
+*.nuget/
+.nuget/
+
+# Archivos de configuración de entorno
+########################
+appsettings.Development.json
+appsettings.Local.json
+appsettings.*.json
+.env
+.env.*
+
+# Archivos de logs
+########################
+*.log
+logs/
+log/
+
+# Configuración de IDEs
+########################
+.vscode/
+*.code-workspace
+
+# Archivos temporales del sistema operativo
+########################
+*.swp
+*.bak
+*.tmp
+*.temp
+
+# Archivos de cache de análisis
+########################
+*.VisualState.xml
+*.opendb
+*.cache
+*.dbmdl
+*.ide/
+*.vspscc
+*.vssscc
+
+# Archivos de paquetes NuGet
+########################
+project.lock.json
+project.fragment.lock.json
+*.nuget.props
+*.nuget.targets
+
+# Carpetas de pruebas (unitarias/integración)
+########################
+TestResults/
+coverage/
+.coverage/
+.coverlet/
+
+# Archivos para Docker
+########################
+*.pid
+*.seed
+docker-compose.override.yml
+
+# Archivos para Clean Architecture (específicos)
+########################
+# Si tienes capas como:
+# - Core (Dominio)
+# - Application
+# - Infrastructure
+# - WebAPI o Presentation
+# Solo guarda el código fuente, ignora artefactos generados
+Core/bin/
+Core/obj/
+Application/bin/
+Application/obj/
+Infrastructure/bin/
+Infrastructure/obj/
+WebAPI/bin/
+WebAPI/obj/
+Presentation/bin/
+Presentation/obj/
+
+# Archivos de configuración locales (seguridad)
+########################
+secrets.json
+*.pfx
+*.cer
+*.key
+*.pem
+
+# Archivos de migraciones (opcional)
+# Si no quieres versionar los binarios de EF:
+########################
+Migrations/
